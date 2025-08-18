@@ -1,0 +1,77 @@
+{
+  "buildingCategory": "Assembly / Recreational Building",
+  "buildingType": "Auditorium / Theater",
+  "levels": [
+    {
+      "levelName": "Basement / Lower Ground Floor",
+      "rooms": [
+        "Green Rooms / Dressing Rooms",
+        "Makeup Rooms",
+        "Costume Storage",
+        "Electrical Room",
+        "HVAC Plant Room",
+        "Fire Pump Room",
+        "Staff Lounge / Pantry",
+        "Storage / Utility Room",
+        "Service Corridors & Shafts"
+      ]
+    },
+    {
+      "levelName": "Ground Floor",
+      "rooms": [
+        "Main Entrance Lobby / Foyer",
+        "Ticket Counter / Box Office",
+        "Security Check Area",
+        "Waiting Area",
+        "Main Auditorium Hall",
+        "Control Room (Audio/Visual Booth)",
+        "Public Toilets (Male/Female/Accessible)",
+        "Wheelchair Holding Space",
+        "Drinking Water Point",
+        "Lift Lobby",
+        "Staircases & Emergency Exits",
+        "Cloak Room / Lost & Found"
+      ]
+    },
+    {
+      "levelName": "Mezzanine / Balcony Level",
+      "rooms": [
+        "Upper Balcony Seating Area",
+        "AV/Projection Booth (Secondary)",
+        "Balcony Toilets",
+        "Corridor & Egress Paths"
+      ]
+    },
+    {
+      "levelName": "First Floor",
+      "rooms": [
+        "Administrative Offices",
+        "Conference / Meeting Room",
+        "Cafeteria / Food Court",
+        "VIP Lounge / Guest Room",
+        "Public Toilets (Male/Female)",
+        "Lift & Stair Lobbies",
+        "Pantry / Service Counter",
+        "Janitor Room / Housekeeping"
+      ]
+    },
+    {
+      "levelName": "Second Floor and Above",
+      "rooms": [
+        "Studio / Rehearsal Rooms",
+        "Seminar Hall / Multipurpose Room",
+        "Lighting/Acoustic Control Room",
+        "Archive / Documentation Room",
+        "Roof Access / HVAC Equipment"
+      ]
+    },
+    {
+      "levelName": "Roof Level / Terrace",
+      "rooms": [
+        "Cooling Tower / HVAC Units",
+        "Solar Panels / Green Roof",
+        "Maintenance Access"
+      ]
+    }
+  ]
+} 
